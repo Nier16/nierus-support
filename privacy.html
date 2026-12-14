@@ -10,12 +10,42 @@
   h2 { font-size: 1.2rem; margin-top: 1.8rem; }
   hr { border: 0; border-top: 1px solid #ddd7cb; margin: 2.5rem 0; }
   .meta { color: #5b6472; font-size: 0.92rem; }
-  a { color: #1e4a7a; }
+  a { color: #1e4a7a; overflow-wrap: anywhere; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+  .deletion { background: white; border: 1px solid #d5dbe2; border-top: 4px solid #1e4a7a; border-radius: 12px; padding: 1.2rem; margin: 1.5rem 0; scroll-margin-top: 1rem; }
+  .deletion h2 { margin: 0 0 .4rem; font-size: 1.4rem; line-height: 1.3; }
+  .deletion h3 { font-size: 1.05rem; margin-bottom: .25rem; }
+  .deletion p { margin: .25rem 0 .75rem; }
+  .deletion ol { padding-left: 1.25rem; }
+  .deletion li { margin-bottom: .5rem; }
+  .request { display: inline-block; padding: .65rem 1rem; background: #1e4a7a; color: white; border-radius: 7px; font-weight: 600; }
+  a:focus-visible { outline: 3px solid #ac5304; outline-offset: 3px; }
 </style>
 </head>
 <body>
+  <nav aria-label="Privacy and data deletion">
+    <a href="#delete-data">SLIPWAY data deletion</a>
+    <a lang="fr" href="#suppression-donnees">Supprimer mes données SLIPWAY</a>
+    <a lang="fr" href="#fr">Politique en français</a>
+  </nav>
   <h1>Privacy Policy — Nierus Games</h1>
-  <p class="meta">Last updated: December 13, 2026 · Applies to: <strong>CLUEFOLD</strong>, <strong>SLIPWAY</strong>, <strong>SNAPSHIFT</strong>, and <strong>STACKFLOW</strong>.</p>
+  <p class="meta">Updated December 14, 2026 · <strong>CLUEFOLD</strong>, <strong>SLIPWAY</strong>, <strong>SNAPSHIFT</strong>, and <strong>STACKFLOW</strong>.</p>
+
+  <section class="deletion" id="delete-data" aria-labelledby="delete-title">
+    <h2 id="delete-title">SLIPWAY — Delete my data</h2>
+    <a lang="fr" href="#suppression-donnees">Lire en français</a>
+    <h3>Request deletion of support emails</h3>
+    <ol>
+      <li>Email <a href="mailto:serrai.achraf@gmail.com">serrai.achraf@gmail.com</a> from the address you used to contact support. You can do this without opening the game or signing in to SLIPWAY.</li>
+      <li>Use the subject “SLIPWAY — Data deletion” and specify which messages to delete, or ask us to delete all your SLIPWAY correspondence. Do not send passwords, payment details or identity documents.</li>
+    </ol>
+    <a class="request" href="mailto:serrai.achraf@gmail.com?subject=SLIPWAY%20%E2%80%94%20Data%20deletion">Write a deletion request</a>
+    <p>When we close your request, we delete the selected emails, their attachments, your email address in those records and the request itself from our support mailbox. We keep no additional copy of those records after closure.</p>
+    <h3>Erase game progress on your device</h3>
+    <p>Progress, streaks, settings and unlocked collections stay on your device until you erase the game data. Support cannot erase them remotely. On Android, open Settings → Apps → SLIPWAY → Storage → Clear storage. On iOS, choose Delete App. This erases the local save and cannot be undone.</p>
+    <h3>Purchases and subscriptions</h3>
+    <p>Neither step cancels a subscription or deletes the store’s transaction records. Apple and Google manage these records under their own retention policies. Contact <a href="https://support.google.com/googleplay/?hl=en">Google Play</a> or <a href="https://support.apple.com/billing">Apple</a> for help with your store account.</p>
+  </section>
 
   <h2>1. Offline play and local storage</h2>
   <p>Our puzzle games work 100% offline without requiring account creation, login, or submission of your name, email address, location, or contacts. All game progress, settings, daily streaks, and unlocked themes are stored locally on your device. Deleting the app and its local data removes the local save. This does not cancel subscriptions or delete records held by the store.</p>
@@ -37,8 +67,25 @@
 
   <hr />
 
+  <div lang="fr" id="fr">
   <h1>Politique de confidentialité — Nierus Games</h1>
-  <p class="meta">Dernière mise à jour : 13 décembre 2026 · S'applique à : <strong>CLUEFOLD</strong>, <strong>SLIPWAY</strong>, <strong>SNAPSHIFT</strong> et <strong>STACKFLOW</strong>.</p>
+  <p class="meta">Mise à jour le 14 décembre 2026 · <strong>CLUEFOLD</strong>, <strong>SLIPWAY</strong>, <strong>SNAPSHIFT</strong> et <strong>STACKFLOW</strong>.</p>
+
+  <section class="deletion" id="suppression-donnees" aria-labelledby="suppression-titre">
+    <h2 id="suppression-titre">SLIPWAY — Supprimer mes données</h2>
+    <a lang="en" href="#delete-data">Read in English</a>
+    <h3>Demander la suppression des échanges avec le support</h3>
+    <ol>
+      <li>Écrivez à <a href="mailto:serrai.achraf@gmail.com">serrai.achraf@gmail.com</a> depuis l’adresse utilisée pour contacter le support. Vous pouvez le faire sans ouvrir le jeu ni vous connecter à SLIPWAY.</li>
+      <li>Indiquez « SLIPWAY — Suppression des données » en objet. Précisez les messages à supprimer ou demandez la suppression de tous vos échanges concernant SLIPWAY. N’envoyez aucun mot de passe, renseignement bancaire ou justificatif d’identité.</li>
+    </ol>
+    <a class="request" href="mailto:serrai.achraf@gmail.com?subject=SLIPWAY%20%E2%80%94%20Suppression%20des%20donn%C3%A9es">Rédiger ma demande par e-mail</a>
+    <p>À la clôture de votre demande, nous supprimons de la messagerie du support les e-mails concernés, leurs pièces jointes, votre adresse dans ces échanges et la demande elle-même. Nous ne conservons aucune copie supplémentaire de ces éléments après la clôture.</p>
+    <h3>Effacer la progression sur votre appareil</h3>
+    <p>Votre progression, vos séries, vos réglages et vos collections débloquées restent sur votre appareil jusqu’à l’effacement des données du jeu. Le support ne peut pas les effacer à distance. Sur Android, ouvrez Paramètres → Applications → SLIPWAY → Stockage → Effacer les données. Sur iOS, choisissez « Supprimer l’app ». Cette opération efface définitivement la sauvegarde locale.</p>
+    <h3>Achats et abonnements</h3>
+    <p>Ces démarches ne résilient pas les abonnements et ne suppriment pas les justificatifs d’achat détenus par la boutique. Apple et Google appliquent leurs propres durées de conservation. Pour toute demande concernant votre compte en boutique, contactez <a href="https://support.google.com/googleplay/?hl=fr">Google Play</a> ou <a href="https://support.apple.com/fr-fr/billing">Apple</a>.</p>
+  </section>
 
   <h2>1. Aucun compte requis &amp; stockage local</h2>
   <p>Nos jeux de réflexion fonctionnent à 100 % hors-ligne sans création de compte ni collecte de votre nom, adresse e-mail, localisation ou contacts. Votre progression, vos réglages, vos séries quotidiennes et vos thèmes débloqués sont enregistrés localement sur votre appareil. La suppression du jeu et de ses données locales efface la sauvegarde locale. Elle ne résilie pas les abonnements et ne supprime pas les justificatifs détenus par la boutique.</p>
@@ -57,5 +104,6 @@
 
   <h2>5. Contact</h2>
   <p>Pour toute question : <a href="mailto:serrai.achraf@gmail.com">serrai.achraf@gmail.com</a> · <a href="index.html">Page d'assistance</a></p>
+  </div>
 </body>
 </html>
